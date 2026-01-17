@@ -1,0 +1,1 @@
+// Keep the menu of links in one place so that there is only one source of truth to maintain, and make it work on mobile, and web
